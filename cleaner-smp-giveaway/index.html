@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101510">
+  <title>Christmas Giveaway | Cleaner SMP</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true">✦　 ❄　　 ✧　 ❄　　 ✦　　❄</div>
+  <header class="top"><a class="brand" href="/"> <span class="brand-mark">C</span> CLEANER <b>SMP</b></a><a class="admin-link" href="/admin.html">Admin</a></header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">🎄 EVENT • CLEANER SMP</div>
+      <h1>CHRISTMAS<br><span>GIVEAWAY</span></h1>
+      <p class="lead">Eintragen, mitmachen und mit etwas Glück einen Rang gewinnen.</p>
+      <div class="prizes">
+        <article class="prize featured"><div class="prize-icon">👑</div><small>1× GEWINN</small><h2>Cleaner++</h2><p>Der Hauptgewinn</p></article>
+        <article class="prize"><div class="prize-icon">💎</div><small>1× GEWINN</small><h2>Cleaner+</h2><p>Für einen glücklichen Spieler</p></article>
+        <article class="prize"><div class="prize-icon">⭐</div><small>1× GEWINN</small><h2>VIP</h2><p>Vielleicht bist du dabei</p></article>
+      </div>
+    </section>
+    <section class="join panel">
+      <div><div class="eyebrow">DEINE CHANCE</div><h2>Jetzt teilnehmen</h2><p class="muted">Gib deinen Minecraft-Java-/Bedrock-Namen ein.</p></div>
+      <form id="entry-form"><label for="username">Minecraft-Name</label><input id="username" name="username" maxlength="16" minlength="3" placeholder="DeinMinecraftName" autocomplete="off" required pattern="[A-Za-z0-9_]{3,16}"><button id="join-btn" type="submit">Am Giveaway teilnehmen <span>→</span></button><p class="hint">Pro Minecraft-Name ist eine Teilnahme möglich. Kein Passwort eingeben!</p></form>
+      <div id="message" class="message" role="status"></div>
+    </section>
+    <section class="stats"><div class="stat"><strong id="count">–</strong><span>Teilnehmer</span></div><div class="stat"><strong>3</strong><span>Gewinne</span></div><div class="stat"><strong id="state">–</strong><span>Status</span></div></section>
+    <section class="winners panel"><div class="eyebrow">DIE GLÜCKLICHEN</div><h2>Gewinner</h2><div id="winners" class="winner-list"><p class="muted">Die Gewinner werden nach der Auslosung hier angezeigt.</p></div></section>
+    <footer>© Cleaner SMP · <a href="/datenschutz.html">Datenschutzhinweis</a></footer>
+  </main>
+  <script src="/app.js"></script>
+</body></html>

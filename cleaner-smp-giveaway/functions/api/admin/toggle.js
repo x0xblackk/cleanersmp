@@ -1,0 +1,2 @@
+import {isAdmin,unauthorized} from './_auth.js';
+export async function onRequestPost({request,env}){if(!await isAdmin(request,env))return unauthorized();const cur=await env.DB.prepare("SELECT value FROM settings WHERE key='open'").first();const next=cur?.value==='0'?'1':'0';await env.DB.prepare("INSERT INTO settings(key,value) VALUES('open',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").bind(next).run();return Response.json({open:next==='1',message:next==='1'?'Giveaway ist jetzt geöffnet.':'Giveaway wurde geschlossen.'})}

@@ -1,0 +1,2 @@
+import {isAdmin,unauthorized} from './_auth.js';
+export async function onRequestGet({request,env}){if(!await isAdmin(request,env))return unauthorized();const r=await env.DB.prepare('SELECT id,username,created_at FROM entries ORDER BY created_at DESC').all();const s=await env.DB.prepare("SELECT value FROM settings WHERE key='open'").first();return Response.json({entries:r.results??[],open:s?.value!=='0'})}
